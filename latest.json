@@ -1,11 +1,11 @@
 {
-  "version": "0.1.8",
-  "notes": "Récupération des dossiers mis de côté avant une restauration (bouton sur l'accueil). Nouvelle liste « Toutes mes patientes ». Avertissement plus clair avant de restaurer une sauvegarde.",
-  "pub_date": "2026-11-12T09:49:01.397Z",
+  "version": "0.1.9",
+  "notes": "Paragraphes prédéfinis à insérer dans les ordonnances, lettre à un médecin (à imprimer ou exporter en PDF).",
+  "pub_date": "2026-12-24T14:53:12.616Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRzVLWmY1T0YzUU5HaVZzUFR4WUU3ckdHMXE1YVBXTnV5U3ZCakh6ZVJ4b01QWmgxL2JmQkxFTWwzRUd2dFR5M3d5WVNhSU9xQjhuSUJ3SzI2UVRMZVFtelZabFlRYlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NDc2OTQxCWZpbGU6TW9uIENhYmluZXQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS44Cjl3dStYbktuUXowUGpRTWlvV0ZjU21DbG9LeFROeTgwTkUrTlZoMWRHd3E4WVFNQit2ZFlhQmFPaHplYW5uMEUxeGdKQ1YvM2twQklZekRYaVJPcUJ3PT0K",
-      "url": "https://github.com/arthurbazin33/mon-cabinet-mises-a-jour/releases/download/v0.1.8/Mon-Cabinet_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRzVLWmY1T0YzUU9YNytzV0lkSmVVcURDUk1lcHdHNlRwUi9HaWFhOVFYeG5tSGkrWnJ4cGl4WlRXUG51bkhPQjRKVWVVQ1NJTkphc1piTWQ4MzMvbHR5K3pCei9nTHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIzOTkyCWZpbGU6TW9uIENhYmluZXQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS45CmtHNmkrU3B4Uk5GWG5pNkRZcmwxUExWcUxuYzZKTnVBQVlZLzFITDBvOW8xSEI4K2MzQXhINHBEWHhZRVRZWHk0cGRocTFpZnJXdE5PT2cyL2pSa0R3PT0K",
+      "url": "https://github.com/arthurbazin33/mon-cabinet-mises-a-jour/releases/download/v0.1.9/Mon-Cabinet_aarch64.app.tar.gz"
     }
   }
 }
